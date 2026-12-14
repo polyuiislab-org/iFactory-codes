@@ -1,0 +1,8 @@
+// Order 7 | Job 7_7
+Resource Printer: Device<Process>;
+Material Part[1];
+
+Task Main(Material Part) {
+    Process(Printer, Part, "Printing;Duration=43.22;Material=3;Quantity=1");
+    return Part;
+}

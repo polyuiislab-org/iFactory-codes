@@ -1,0 +1,10 @@
+// Order 27 | Job 27_3
+Resource Printer: Device<Process>;
+Resource Bench: Device<Process>;
+Material Part[1];
+
+Task Main(Material Part) {
+    Process(Printer, Part, "Printing;Duration=30.0;Material=10;Quantity=1");
+    Process(Bench, Part, "Assembly;Duration=15");
+    return Part;
+}

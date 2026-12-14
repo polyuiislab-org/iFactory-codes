@@ -1,0 +1,223 @@
+{
+  "order_id": 13,
+  "arrival_time": 0,
+  "due_time": 2114,
+  "jobs": [
+    {
+      "job_id": "13_1",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "13_1_P",
+          "o_type": "P",
+          "material": 5,
+          "machine_times": {
+            "1": {
+              "estimated_time": 29.78,
+              "actual_time": 29.78
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "13_2",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "13_2_P",
+          "o_type": "P",
+          "material": 1,
+          "machine_times": {
+            "1": {
+              "estimated_time": 38.44,
+              "actual_time": 38.44
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "13_3",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "13_3_P",
+          "o_type": "P",
+          "material": 5,
+          "machine_times": {
+            "1": {
+              "estimated_time": 26.48,
+              "actual_time": 26.48
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "13_4",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "13_4_P",
+          "o_type": "P",
+          "material": 10,
+          "machine_times": {
+            "1": {
+              "estimated_time": 31.22,
+              "actual_time": 31.22
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "13_5",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "13_5_P",
+          "o_type": "P",
+          "material": 4,
+          "machine_times": {
+            "1": {
+              "estimated_time": 51.98,
+              "actual_time": 51.98
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "13_6",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "13_6_P",
+          "o_type": "P",
+          "material": 6,
+          "machine_times": {
+            "1": {
+              "estimated_time": 44.31,
+              "actual_time": 44.31
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "13_7",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "13_7_P",
+          "o_type": "P",
+          "material": 6,
+          "machine_times": {
+            "1": {
+              "estimated_time": 53.89,
+              "actual_time": 53.89
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "13_8",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "13_8_P",
+          "o_type": "P",
+          "material": 3,
+          "machine_times": {
+            "1": {
+              "estimated_time": 45.4,
+              "actual_time": 45.4
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "13_9",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "13_9_P",
+          "o_type": "P",
+          "material": 8,
+          "machine_times": {
+            "1": {
+              "estimated_time": 26.58,
+              "actual_time": 26.58
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "13_10",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "13_10_P",
+          "o_type": "P",
+          "material": 6,
+          "machine_times": {
+            "1": {
+              "estimated_time": 45.22,
+              "actual_time": 45.22
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "13_11",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "13_11_P",
+          "o_type": "P",
+          "material": 3,
+          "machine_times": {
+            "1": {
+              "estimated_time": 51.9,
+              "actual_time": 51.9
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "13_12",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "13_12_P",
+          "o_type": "P",
+          "material": 10,
+          "machine_times": {
+            "1": {
+              "estimated_time": 21.63,
+              "actual_time": 21.63
+            }
+          }
+        }
+      ],
+      "JU": []
+    }
+  ]
+}

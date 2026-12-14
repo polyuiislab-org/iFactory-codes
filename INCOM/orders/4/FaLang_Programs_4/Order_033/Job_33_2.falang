@@ -1,0 +1,19 @@
+// Order 33 | Job 33_2
+Resource Scanner: Device<Process>;
+Resource Computer: Device<Process>;
+Resource Printer: Device<Process>;
+Resource Bench: Device<Process>;
+Material Part[1];
+
+Task Design(Material part) {
+    Process(Scanner, part, "Scanning;Duration=15");
+    Process(Computer, part, "Modeling;Duration=10");
+    return part;
+}
+
+Task Main(Material Part) {
+    designed = Design(Part);
+    Process(Printer, designed, "Printing;Duration=32.22;Material=6;Quantity=1");
+    Process(Bench, designed, "Assembly;Duration=15");
+    return designed;
+}

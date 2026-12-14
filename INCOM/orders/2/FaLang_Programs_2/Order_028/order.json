@@ -1,0 +1,205 @@
+{
+  "order_id": 28,
+  "arrival_time": 508.94,
+  "due_time": 766,
+  "jobs": [
+    {
+      "job_id": "28_1",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "28_1_P",
+          "o_type": "P",
+          "material": 10,
+          "machine_times": {
+            "1": {
+              "estimated_time": 52.11,
+              "actual_time": 52.11
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "28_2",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "28_2_P",
+          "o_type": "P",
+          "material": 1,
+          "machine_times": {
+            "1": {
+              "estimated_time": 20.01,
+              "actual_time": 20.01
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "28_3",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "28_3_P",
+          "o_type": "P",
+          "material": 6,
+          "machine_times": {
+            "1": {
+              "estimated_time": 30.24,
+              "actual_time": 30.24
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "28_4",
+      "job_type": 3,
+      "operations": [
+        {
+          "o_id": "28_4_P",
+          "o_type": "P",
+          "material": 1,
+          "machine_times": {
+            "1": {
+              "estimated_time": 26.25,
+              "actual_time": 26.25
+            }
+          }
+        },
+        {
+          "o_id": "28_4_A",
+          "o_type": "A",
+          "standard_A_time": 15,
+          "A_time": 15.0
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "28_5",
+      "job_type": 3,
+      "operations": [
+        {
+          "o_id": "28_5_P",
+          "o_type": "P",
+          "material": 8,
+          "machine_times": {
+            "1": {
+              "estimated_time": 34.83,
+              "actual_time": 34.83
+            }
+          }
+        },
+        {
+          "o_id": "28_5_A",
+          "o_type": "A",
+          "standard_A_time": 15,
+          "A_time": 15.0
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "28_6",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "28_6_P",
+          "o_type": "P",
+          "material": 10,
+          "machine_times": {
+            "1": {
+              "estimated_time": 38.78,
+              "actual_time": 38.78
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "28_7",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "28_7_P",
+          "o_type": "P",
+          "material": 9,
+          "machine_times": {
+            "1": {
+              "estimated_time": 23.18,
+              "actual_time": 23.18
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "28_8",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "28_8_P",
+          "o_type": "P",
+          "material": 9,
+          "machine_times": {
+            "1": {
+              "estimated_time": 37.36,
+              "actual_time": 37.36
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "28_9",
+      "job_type": 3,
+      "operations": [
+        {
+          "o_id": "28_9_P",
+          "o_type": "P",
+          "material": 6,
+          "machine_times": {
+            "1": {
+              "estimated_time": 37.59,
+              "actual_time": 37.59
+            }
+          }
+        },
+        {
+          "o_id": "28_9_A",
+          "o_type": "A",
+          "standard_A_time": 15,
+          "A_time": 15.0
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "28_10",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "28_10_P",
+          "o_type": "P",
+          "material": 8,
+          "machine_times": {
+            "1": {
+              "estimated_time": 21.71,
+              "actual_time": 21.71
+            }
+          }
+        }
+      ],
+      "JU": []
+    }
+  ]
+}

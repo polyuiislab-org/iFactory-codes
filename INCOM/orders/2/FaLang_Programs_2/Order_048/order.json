@@ -1,0 +1,199 @@
+{
+  "order_id": 48,
+  "arrival_time": 3500.83,
+  "due_time": 3781,
+  "jobs": [
+    {
+      "job_id": "48_1",
+      "job_type": 3,
+      "operations": [
+        {
+          "o_id": "48_1_P",
+          "o_type": "P",
+          "material": 7,
+          "machine_times": {
+            "1": {
+              "estimated_time": 46.27,
+              "actual_time": 46.27
+            }
+          }
+        },
+        {
+          "o_id": "48_1_A",
+          "o_type": "A",
+          "standard_A_time": 15,
+          "A_time": 15.0
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "48_2",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "48_2_P",
+          "o_type": "P",
+          "material": 2,
+          "machine_times": {
+            "1": {
+              "estimated_time": 20.99,
+              "actual_time": 20.99
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "48_3",
+      "job_type": 3,
+      "operations": [
+        {
+          "o_id": "48_3_P",
+          "o_type": "P",
+          "material": 9,
+          "machine_times": {
+            "1": {
+              "estimated_time": 25.4,
+              "actual_time": 25.4
+            }
+          }
+        },
+        {
+          "o_id": "48_3_A",
+          "o_type": "A",
+          "standard_A_time": 15,
+          "A_time": 15.0
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "48_4",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "48_4_P",
+          "o_type": "P",
+          "material": 6,
+          "machine_times": {
+            "1": {
+              "estimated_time": 36.96,
+              "actual_time": 36.96
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "48_5",
+      "job_type": 3,
+      "operations": [
+        {
+          "o_id": "48_5_P",
+          "o_type": "P",
+          "material": 3,
+          "machine_times": {
+            "1": {
+              "estimated_time": 31.34,
+              "actual_time": 31.34
+            }
+          }
+        },
+        {
+          "o_id": "48_5_A",
+          "o_type": "A",
+          "standard_A_time": 15,
+          "A_time": 15.0
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "48_6",
+      "job_type": 3,
+      "operations": [
+        {
+          "o_id": "48_6_P",
+          "o_type": "P",
+          "material": 6,
+          "machine_times": {
+            "1": {
+              "estimated_time": 54.97,
+              "actual_time": 54.97
+            }
+          }
+        },
+        {
+          "o_id": "48_6_A",
+          "o_type": "A",
+          "standard_A_time": 15,
+          "A_time": 15.0
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "48_7",
+      "job_type": 3,
+      "operations": [
+        {
+          "o_id": "48_7_P",
+          "o_type": "P",
+          "material": 1,
+          "machine_times": {
+            "1": {
+              "estimated_time": 21.09,
+              "actual_time": 21.09
+            }
+          }
+        },
+        {
+          "o_id": "48_7_A",
+          "o_type": "A",
+          "standard_A_time": 15,
+          "A_time": 15.0
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "48_8",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "48_8_P",
+          "o_type": "P",
+          "material": 2,
+          "machine_times": {
+            "1": {
+              "estimated_time": 58.39,
+              "actual_time": 58.39
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "48_9",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "48_9_P",
+          "o_type": "P",
+          "material": 1,
+          "machine_times": {
+            "1": {
+              "estimated_time": 30.34,
+              "actual_time": 30.34
+            }
+          }
+        }
+      ],
+      "JU": []
+    }
+  ]
+}

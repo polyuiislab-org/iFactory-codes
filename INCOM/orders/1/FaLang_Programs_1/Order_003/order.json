@@ -1,0 +1,205 @@
+{
+  "order_id": 3,
+  "arrival_time": 0,
+  "due_time": 1505,
+  "jobs": [
+    {
+      "job_id": "3_1",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "3_1_P",
+          "o_type": "P",
+          "material": 7,
+          "machine_times": {
+            "1": {
+              "estimated_time": 58.56,
+              "actual_time": 58.56
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "3_2",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "3_2_P",
+          "o_type": "P",
+          "material": 6,
+          "machine_times": {
+            "1": {
+              "estimated_time": 36.17,
+              "actual_time": 36.17
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "3_3",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "3_3_P",
+          "o_type": "P",
+          "material": 2,
+          "machine_times": {
+            "1": {
+              "estimated_time": 45.19,
+              "actual_time": 45.19
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "3_4",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "3_4_P",
+          "o_type": "P",
+          "material": 2,
+          "machine_times": {
+            "1": {
+              "estimated_time": 36.74,
+              "actual_time": 36.74
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "3_5",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "3_5_P",
+          "o_type": "P",
+          "material": 4,
+          "machine_times": {
+            "1": {
+              "estimated_time": 48.15,
+              "actual_time": 48.15
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "3_6",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "3_6_P",
+          "o_type": "P",
+          "material": 8,
+          "machine_times": {
+            "1": {
+              "estimated_time": 39.03,
+              "actual_time": 39.03
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "3_7",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "3_7_P",
+          "o_type": "P",
+          "material": 2,
+          "machine_times": {
+            "1": {
+              "estimated_time": 35.84,
+              "actual_time": 35.84
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "3_8",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "3_8_P",
+          "o_type": "P",
+          "material": 7,
+          "machine_times": {
+            "1": {
+              "estimated_time": 36.04,
+              "actual_time": 36.04
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "3_9",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "3_9_P",
+          "o_type": "P",
+          "material": 7,
+          "machine_times": {
+            "1": {
+              "estimated_time": 56.66,
+              "actual_time": 56.66
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "3_10",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "3_10_P",
+          "o_type": "P",
+          "material": 4,
+          "machine_times": {
+            "1": {
+              "estimated_time": 53.75,
+              "actual_time": 53.75
+            }
+          }
+        }
+      ],
+      "JU": []
+    },
+    {
+      "job_id": "3_11",
+      "job_type": 4,
+      "operations": [
+        {
+          "o_id": "3_11_P",
+          "o_type": "P",
+          "material": 5,
+          "machine_times": {
+            "1": {
+              "estimated_time": 43.33,
+              "actual_time": 43.33
+            }
+          }
+        }
+      ],
+      "JU": []
+    }
+  ]
+}
